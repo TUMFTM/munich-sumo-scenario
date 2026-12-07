@@ -1,0 +1,30 @@
+name: smoke test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  run-scenario:
+    name: load scenario and simulate 30 minutes
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Eclipse SUMO 1.26.0
+        run: pip install eclipse-sumo==1.26.0
+
+      - name: Check Python scripts compile
+        run: python -m py_compile run_scenario.py
+
+      - name: Run 05:50-06:20 headless
+        run: |
+          python run_scenario.py --end 22800
+          cat output/statistics.xml
+          test -s output/edgedata_15min.xml

@@ -1,0 +1,27 @@
+# SUMO logs and error files
+*.log
+*.err
+
+# SUMO simulation outputs (large XML dumps)
+output/
+*tripinfo*.xml
+*fcd*.xml
+*summary*.xml
+*statistic*.xml
+*emission*.xml
+*vehroutes*.xml
+*edgedata*.xml
+*detector*.out.xml
+
+# Netedit backups
+*.backup
+*.bak
+
+# Unpacked route file (SUMO reads the .gz directly)
+demand/sampled_routes.rou.xml
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+__pycache__/

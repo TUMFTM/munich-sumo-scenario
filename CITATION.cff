@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this scenario, please cite the paper below (accepted at ITSC 2026, to appear)."
+title: "Munich City Center SUMO Scenario"
+type: dataset
+authors:
+  - family-names: Mutter
+    given-names: Joshua Alban
+    affiliation: "Technical University of Munich, Institute of Automotive Technology"
+repository-code: "https://github.com/TUMFTM/munich-sumo-scenario"
+license: Apache-2.0
+keywords:
+  - SUMO
+  - microscopic traffic simulation
+  - demand generation
+  - digital twin
+  - Munich
+preferred-citation:
+  type: conference-paper
+  title: "Data-Driven Microscopic Traffic Demand Synthesis: Fusing Sparse Stationary Sensors and Floating Car Data"
+  authors:
+    - family-names: Mutter
+      given-names: Joshua Alban
+    - family-names: Schuhmann
+      given-names: Fabian
+    - family-names: Lienkamp
+      given-names: Markus
+  collection-title: "2026 IEEE 29th International Conference on Intelligent Transportation Systems (ITSC)"
+  year: 2026
+  status: in-press
+  notes: "Accepted, to appear"

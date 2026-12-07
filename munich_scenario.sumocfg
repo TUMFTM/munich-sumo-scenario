@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Munich city center, typical weekday morning (06:00-12:00).
+     Times are seconds since midnight: 21000 = 05:50, 43200 = 12:00.
+     Demand comes in 24 intervals of 15 minutes from 05:50 to 11:50. -->
+
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="network/munich_scenario.net.xml"/>
+        <route-files value="demand/sampled_routes.rou.xml.gz"/>
+        <additional-files value="demand/vehicle_types.add.xml,network/munich_scenario.poly.xml"/>
+    </input>
+
+    <time>
+        <begin value="21000"/>
+        <end value="43200"/>
+        <step-length value="1.0"/>
+    </time>
+
+    <report>
+        <verbose value="true"/>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <random_number>
+        <seed value="42"/>
+    </random_number>
+
+    <gui_only>
+        <gui-settings-file value="gui/munich_scenario.view.xml"/>
+    </gui_only>
+
+</sumoConfiguration>
